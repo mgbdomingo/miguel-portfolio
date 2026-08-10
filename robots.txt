@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://migueldomingo.space/sitemap.xml
